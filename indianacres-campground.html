@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Own a Deeded RV Lot in Virginia | Free Tour | Indian Acres</title>
+<meta name="description" content="Own your own deeded RV lot at Indian Acres, Thornburg VA. 5 lakes, 3 pools, 802 private acres. Lots from $8,750. Book a free personal tour with Chris.">
+<meta name="theme-color" content="#14305a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --navy:#14305a;--navy-d:#0e2343;--red:#c8372d;--red-d:#a92a21;
+  --green:#1f7a4d;--bg:#f7f5f0;--line:#e6e1d6;--ink:#152033;--muted:#5d6675;
+  --r:16px;--shadow:0 24px 50px -24px rgba(14,35,67,.35);--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;color:var(--navy)}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:800}
+.wrap{width:min(1140px,92%);margin-inline:auto}
+section{padding:80px 0}
+.center{text-align:center}
+.center .sub{margin-inline:auto}
+.sub{color:var(--muted);font-size:1.08rem;max-width:58ch;margin-top:.7rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:1rem 1.6rem;border-radius:12px;font:inherit;font-weight:700;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:transform .2s var(--ease),background .2s,color .2s,box-shadow .2s;white-space:nowrap}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 26px -12px rgba(200,55,45,.75)}
+.btn-red:hover{background:var(--red-d);transform:translateY(-2px)}
+.btn-out{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-out:hover{background:var(--navy);color:#fff}
+:focus-visible{outline:3px solid #f0b429;outline-offset:3px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* header: logo + phone only */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:70px}
+.bar img{height:44px;width:auto}
+.call{display:flex;align-items:center;gap:.7rem;font-weight:700;color:var(--navy)}
+.call small{display:block;font-size:.72rem;font-weight:600;color:var(--muted);line-height:1.1}
+.call i{width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center}
+
+/* hero */
+.hero{background:var(--bg);padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:start}
+.pill{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);padding:.4rem .85rem;border-radius:99px;font-size:.85rem;font-weight:600;color:var(--navy)}
+.pill b{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.hero h1{font-size:clamp(2.3rem,4.8vw,3.5rem);font-weight:800;margin:1rem 0 .9rem}
+.hero h1 span{color:var(--red)}
+.hero .sub{margin-top:0}
+.checks{list-style:none;display:grid;gap:.55rem;margin:1.4rem 0 1.6rem}
+.checks li{display:flex;gap:.65rem;align-items:flex-start;font-weight:600}
+.checks i{color:var(--green);margin-top:.28rem}
+.hero-photo{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;box-shadow:var(--shadow)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.price{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:12px;padding:.55rem .9rem;box-shadow:var(--shadow)}
+.price small{display:block;font-size:.72rem;color:var(--muted);font-weight:600}
+.price strong{font-size:1.35rem;color:var(--navy)}
+
+/* form */
+.card{background:#fff;border-radius:20px;padding:30px;box-shadow:var(--shadow);border:1px solid var(--line);position:sticky;top:90px}
+.card h2{font-size:1.55rem}
+.card .lead{color:var(--muted);font-size:.95rem;margin:.35rem 0 1.3rem}
+.free{display:inline-block;background:#e7f4ec;color:var(--green);font-size:.78rem;font-weight:700;padding:.25rem .6rem;border-radius:6px;margin-bottom:.7rem}
+.f{margin-bottom:.85rem}
+.f label{display:block;font-size:.82rem;font-weight:700;color:var(--navy);margin-bottom:.3rem}
+.f input{width:100%;font:inherit;font-size:16px;padding:.8rem .9rem;border:1.5px solid var(--line);border-radius:10px;background:#fbfaf7;transition:border-color .2s,box-shadow .2s}
+.f input:focus{outline:none;border-color:var(--navy);background:#fff;box-shadow:0 0 0 4px rgba(20,48,90,.1)}
+.f .err{display:none;font-size:.78rem;color:var(--red);margin-top:.25rem}
+.f.bad input{border-color:var(--red)}
+.f.bad .err{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.card .btn{width:100%;padding:1.1rem;font-size:1.05rem}
+.trust{display:flex;justify-content:center;gap:1.1rem;flex-wrap:wrap;margin-top:.9rem;font-size:.8rem;color:var(--muted)}
+.trust i{color:var(--green);margin-right:.25rem}
+.chosen{display:none;background:var(--bg);border-radius:10px;padding:.6rem .8rem;font-size:.88rem;font-weight:600;color:var(--navy);margin-bottom:.9rem}
+.chosen.on{display:flex;justify-content:space-between;align-items:center}
+.chosen button{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1rem}
+.ok{display:none;text-align:center;padding:1rem 0}
+.ok i{font-size:3rem;color:var(--green)}
+.ok h2{margin:.8rem 0 .4rem}
+.ok p{color:var(--muted);margin-bottom:1.2rem}
+.card.done form{display:none}
+.card.done .ok{display:block}
+
+/* proof strip */
+.proof{border-bottom:1px solid var(--line);padding:30px 0}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.proof b{display:block;font-size:2rem;font-weight:800;color:var(--navy);line-height:1}
+.proof span{font-size:.88rem;color:var(--muted);font-weight:600}
+
+/* lots */
+.lots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.lot{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s}
+.lot:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.lot figure{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg)}
+.lot img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.lot:hover img{transform:scale(1.05)}
+.lot figure span{position:absolute;top:12px;left:12px;background:#fff;color:var(--navy);font-size:.75rem;font-weight:700;padding:.3rem .6rem;border-radius:6px}
+.lot figure span.hot{background:var(--red);color:#fff}
+.lot > div{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.lot .top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
+.lot h3{font-size:1.15rem}
+.lot .pr{font-size:1.4rem;font-weight:800;color:var(--red)}
+.lot p{color:var(--muted);font-size:.93rem;margin:.35rem 0 1.1rem}
+.lot .btn{margin-top:auto;padding:.8rem;font-size:.95rem}
+.more{margin-top:28px;text-align:center;color:var(--muted)}
+.more a{color:var(--navy);font-weight:700;border-bottom:2px solid var(--red)}
+
+/* included */
+.inc{background:var(--bg)}
+.inc-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center}
+.inc-photo{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.2;box-shadow:var(--shadow)}
+.inc-photo img{width:100%;height:100%;object-fit:cover}
+.dues{display:inline-flex;align-items:baseline;gap:.4rem;margin-top:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.6rem 1rem}
+.dues b{font-size:1.6rem;color:var(--red)}
+.dues span{color:var(--muted);font-size:.92rem}
+.icons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1.6rem}
+.icons div{display:flex;align-items:center;gap:.7rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600;font-size:.95rem}
+.icons i{color:var(--navy);width:20px;text-align:center}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px;counter-reset:s}
+.step{text-align:center;padding:10px 18px}
+.step i{width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:1.4rem;margin:0 auto 1rem;position:relative}
+.step i::after{counter-increment:s;content:counter(s);position:absolute;top:-4px;right:-4px;width:24px;height:24px;border-radius:50%;background:var(--red);font:700 .75rem "Plus Jakarta Sans";display:grid;place-items:center;border:2px solid #fff}
+.step h3{font-size:1.15rem;margin-bottom:.35rem}
+.step p{color:var(--muted);font-size:.95rem}
+.vs{margin:44px auto 0;max-width:760px;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.vs div{padding:20px 22px}
+.vs div:last-child{background:#eef7f1}
+.vs h4{font-size:.85rem;color:var(--muted);margin-bottom:.5rem}
+.vs div:last-child h4{color:var(--green)}
+.vs li{list-style:none;font-size:.95rem;display:flex;gap:.5rem;margin:.3rem 0}
+.vs .fa-xmark{color:#a0a7b2;margin-top:.3rem}
+.vs .fa-check{color:var(--green);margin-top:.3rem}
+
+/* faq */
+.faq{max-width:760px;margin:36px auto 0}
+.q{border-bottom:1px solid var(--line)}
+.q button{width:100%;display:flex;justify-content:space-between;gap:1rem;align-items:center;background:none;border:0;font:inherit;font-weight:700;font-size:1.03rem;color:var(--navy);text-align:left;padding:18px 0;cursor:pointer}
+.q button i{color:var(--red);transition:transform .3s}
+.q.open button i{transform:rotate(45deg)}
+.a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s var(--ease)}
+.q.open .a{grid-template-rows:1fr}
+.a p{overflow:hidden;color:var(--muted)}
+.q.open .a p{padding-bottom:18px}
+
+/* final */
+.final{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
+.final h2{color:#fff}
+.final .sub{color:#c3cde0}
+.final-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:1.8rem}
+.final .btn-out{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.final .btn-out:hover{background:#fff;color:var(--navy)}
+footer{background:var(--navy-d);color:#93a2bd;font-size:.85rem;padding:22px 0;text-align:center}
+footer a{color:#fff}
+.mbar{display:none}
+
+@media (max-width:960px){
+  .hero-grid,.inc-grid{grid-template-columns:1fr}
+  .card{position:static}
+  .lots{grid-template-columns:1fr 1fr}
+  .lots .lot:last-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+  body{font-size:16px;padding-bottom:72px}
+  section{padding:60px 0}
+  .hero{padding:32px 0 52px}
+  .bar{height:62px}.bar img{height:36px}
+  .call small{display:none}
+  .call span{display:none}
+  .card{padding:24px 18px}
+  .hero-photo{display:none}
+  .checks{margin-bottom:0}
+  .row2,.icons,.vs{grid-template-columns:1fr}
+  .proof-grid{grid-template-columns:1fr 1fr;gap:22px}
+  .lots,.steps{grid-template-columns:1fr}
+  .lots .lot:last-child{grid-column:auto}
+  .mbar{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;position:fixed;inset:auto 0 0 0;z-index:50;background:#fff;padding:10px 12px;border-top:1px solid var(--line);box-shadow:0 -8px 20px -12px rgba(0,0,0,.25)}
+  .mbar .btn{padding:.85rem .5rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <img src="https://indianacrescampground.com/manus-storage/ia-logo-horizontal_7bdcc561.webp" alt="Indian Acres Campground">
+    <a class="call" href="tel:5404029321" aria-label="Call Chris at 540-402-9321"><i class="fa-solid fa-phone"></i><span><small>Call or text Chris</small>540-402-9321</span></a>
+  </div>
+</header>
+
+<main>
+<!-- HERO + FORM -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="pill"><b></b>Deeded RV lots available now</span>
+      <h1>Own your own campsite in Virginia from <span>$8,750</span></h1>
+      <p class="sub">Stop paying nightly rates. Buy a deeded lot at Indian Acres in Thornburg, VA, leave your RV set up and come back any weekend you like.</p>
+      <ul class="checks">
+        <li><i class="fa-solid fa-circle-check"></i>You own the deed outright, not a timeshare or lease</li>
+        <li><i class="fa-solid fa-circle-check"></i>5 lakes, 3 pools, golf and more, all included in dues</li>
+        <li><i class="fa-solid fa-circle-check"></i>Free personal tour with Chris, no $35 application fee</li>
+      </ul>
+      <div class="hero-photo">
+        <img src="https://indianacrescampground.com/manus-storage/DJI_20240818170534_0024_D_338fac3f.jpeg" alt="Aerial view of the Indian Acres pools, lake and wooded lots" fetchpriority="high">
+        <div class="price"><small>Just off I-95 Exit 118</small><strong>Thornburg, VA</strong></div>
+      </div>
+    </div>
+
+    <div class="card reveal" id="tour">
+      <form id="form" name="tour-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="tour-request">
+        <input type="hidden" name="lot" id="lotField" value="Not specified">
+        <p hidden><label>Leave empty <input name="bot-field"></label></p>
+        <span class="free">100% FREE &middot; NO OBLIGATION</span>
+        <h2>Book your free lot tour</h2>
+        <p class="lead">Chris will call or text to confirm a time that suits you.</p>
+        <div class="chosen" id="chosen"><span></span><button type="button" aria-label="Clear selected lot">&times;</button></div>
+        <div class="f"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" placeholder="Your name"><div class="err">Please enter your name</div></div>
+        <div class="f"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(540) 555 0123"><div class="err">Please enter a valid phone number</div></div>
+        <div class="row2">
+          <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com"><div class="err">Please enter a valid email</div></div>
+          <div class="f"><label for="date">Preferred day</label><input id="date" name="date" type="date"><div class="err">Please pick a day</div></div>
+        </div>
+        <button class="btn btn-red" type="submit">Get My Free Tour <i class="fa-solid fa-arrow-right"></i></button>
+        <div class="trust"><span><i class="fa-solid fa-lock"></i>Your info stays private</span><span><i class="fa-solid fa-handshake"></i>No pressure</span></div>
+      </form>
+      <div class="ok" role="status" aria-live="polite">
+        <i class="fa-solid fa-circle-check"></i>
+        <h2>You're booked in!</h2>
+        <p>Chris will reach out shortly to confirm your tour. Want to talk now?</p>
+        <a class="btn btn-red" href="tel:5404029321"><i class="fa-solid fa-phone"></i>Call 540-402-9321</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<div class="proof">
+  <div class="wrap proof-grid">
+    <div><b>802</b><span>private acres</span></div>
+    <div><b>5</b><span>fishing lakes</span></div>
+    <div><b>210</b><span>nights a year on your lot</span></div>
+    <div><b>60+</b><span>years of community</span></div>
+  </div>
+</div>
+
+<!-- LOTS -->
+<section>
+  <div class="wrap center">
+    <h2 class="reveal">Lots available right now</h2>
+    <p class="sub reveal">Sold directly by the owner with no agent fees. Good lots go fast.</p>
+    <div class="lots" id="lots" style="text-align:left"></div>
+    <p class="more reveal">More lots are available, including doubles and lake view sites. <a href="#tour">See them all on your tour</a></p>
+  </div>
+</section>
+
+<!-- INCLUDED -->
+<section class="inc">
+  <div class="wrap inc-grid">
+    <div class="inc-photo reveal"><img src="https://indianacrescampground.com/manus-storage/ia-rv-lot_aaa4c19c.webp" alt="Travel trailer with awning out on a wooded lot at Indian Acres" loading="lazy"></div>
+    <div class="reveal">
+      <h2>One yearly fee. Everything included.</h2>
+      <p class="sub">No per use fees and no surprise charges. Electric is included, and unlimited water is just $150 a year.</p>
+      <div class="dues"><b>$1,656</b><span>per year in dues</span></div>
+      <div class="icons">
+        <div><i class="fa-solid fa-person-swimming"></i>3 swimming pools</div>
+        <div><i class="fa-solid fa-fish"></i>5 fishing lakes</div>
+        <div><i class="fa-solid fa-golf-ball-tee"></i>9 hole golf course</div>
+        <div><i class="fa-solid fa-table-tennis-paddle-ball"></i>Tennis &amp; pickleball</div>
+        <div><i class="fa-solid fa-shower"></i>Modern bathhouses</div>
+        <div><i class="fa-solid fa-people-group"></i>Clubhouse &amp; events</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap center">
+    <h2 class="reveal">Three easy steps to your own lot</h2>
+    <div class="steps">
+      <div class="step reveal"><i class="fa-solid fa-calendar-check"></i><h3>Book a free tour</h3><p>Fill in the form or call Chris. It takes 30 seconds.</p></div>
+      <div class="step reveal"><i class="fa-solid fa-map-location-dot"></i><h3>Walk the lots</h3><p>Chris shows you every available lot plus the lakes, pools and clubhouse.</p></div>
+      <div class="step reveal"><i class="fa-solid fa-key"></i><h3>Own your deed</h3><p>Pick your lot, buy direct from the owner and bring your camper.</p></div>
+    </div>
+    <div class="vs reveal" style="text-align:left">
+      <div><h4>Official POA tour</h4><ul><li><i class="fa-solid fa-xmark"></i>$35 application fee</li><li><i class="fa-solid fa-xmark"></i>Self guided, on your own</li></ul></div>
+      <div><h4>Tour with Chris</h4><ul><li><i class="fa-solid fa-check"></i>Completely free</li><li><i class="fa-solid fa-check"></i>Personal walkthrough</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--bg)">
+  <div class="wrap">
+    <h2 class="center reveal">Quick answers</h2>
+    <div class="faq reveal" id="faq">
+      <div class="q open"><button aria-expanded="true">Do I really own the land?<i class="fa-solid fa-plus"></i></button><div class="a"><p>Yes. Every lot is deeded real property that you own outright. It is not a timeshare, lease or membership.</p></div></div>
+      <div class="q"><button aria-expanded="false">What does it cost each year?<i class="fa-solid fa-plus"></i></button><div class="a"><p>Annual dues are $1,656 and include electric and every amenity. Unlimited water is optional at $150 a year.</p></div></div>
+      <div class="q"><button aria-expanded="false">How often can I stay on my lot?<i class="fa-solid fa-plus"></i></button><div class="a"><p>The campground is open all year and owners can stay up to 210 nights a year, whenever they like.</p></div></div>
+      <div class="q"><button aria-expanded="false">Where is Indian Acres?<i class="fa-solid fa-plus"></i></button><div class="a"><p>6437 Morris Road, Thornburg, VA 22565, just off I-95 Exit 118 between Richmond and Washington D.C.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap reveal">
+    <h2>Your lot is waiting. Come see it this weekend.</h2>
+    <p class="sub" style="margin-inline:auto">Free tour, no application fee, no obligation.</p>
+    <div class="final-cta">
+      <a class="btn btn-red" href="#tour">Book My Free Tour <i class="fa-solid fa-arrow-right"></i></a>
+      <a class="btn btn-out" href="tel:5404029321"><i class="fa-solid fa-phone"></i>Call 540-402-9321</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="yr">2026</span> Indian Acres LLC &middot; 6437 Morris Road, Thornburg, VA 22565 &middot; <a href="mailto:Chris@IndianAcresCampground.com">Chris@IndianAcresCampground.com</a></div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-out" href="tel:5404029321"><i class="fa-solid fa-phone"></i>Call</a>
+  <a class="btn btn-red" href="#tour">Book Free Tour</a>
+</div>
+
+<script>
+{
+const IMG='https://indianacrescampground.com/manus-storage/';
+const lots=[
+  {id:'17-253',price:'$8,750',tag:'Lowest price',hot:1,img:'IMG_0872_1f5d7794.jpg',desc:'Flat 2,800 sq ft lot in a great location. The easiest way to get started.'},
+  {id:'5-176',price:'$10,500',tag:'Camper available',img:'camper-jayco-cover_a128c93f.jpg',desc:'X-large corner lot with lake access, across from the bathhouse. 26 ft Jayco camper available for $5,000.'},
+  {id:'15-257',price:'$42,500',tag:'Waterfront',img:'55F8B398-18C0-46E9-BA04-076907B44FE4_4_5005_c_24977411.jpeg',desc:'Waterfront lot with its own dock and shed. 4,467 sq ft right on the lake.'}
+];
+const grid=document.getElementById('lots');
+grid.innerHTML=lots.map(l=>`<article class="lot reveal"><figure><img src="${IMG+l.img}" alt="Lot ${l.id} at Indian Acres" loading="lazy"><span class="${l.hot?'hot':''}">${l.tag}</span></figure><div><div class="top"><h3>Lot ${l.id}</h3><span class="pr">${l.price}</span></div><p>${l.desc}</p><a class="btn btn-out" href="#tour" data-lot="Lot ${l.id} (${l.price})">Tour this lot</a></div></article>`).join('');
+
+const lotField=document.getElementById('lotField'),chosen=document.getElementById('chosen');
+grid.addEventListener('click',e=>{
+  const b=e.target.closest('[data-lot]');if(!b)return;
+  lotField.value=b.dataset.lot;
+  chosen.querySelector('span').textContent='Touring: '+b.dataset.lot;
+  chosen.classList.add('on');
+  setTimeout(()=>document.getElementById('name').focus({preventScroll:true}),600);
+});
+chosen.querySelector('button').addEventListener('click',()=>{lotField.value='Not specified';chosen.classList.remove('on')});
+
+/* form */
+const form=document.getElementById('form');
+const dt=document.getElementById('date');const t=new Date();t.setDate(t.getDate()+1);
+dt.min=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+const rules={name:v=>v.trim().length>1,phone:v=>v.replace(/\D/g,'').length>=10,email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),date:v=>!!v};
+Object.keys(rules).forEach(k=>{const i=document.getElementById(k);i.addEventListener('input',()=>{if(rules[k](i.value))i.parentElement.classList.remove('bad')})});
+form.addEventListener('submit',async e=>{
+  e.preventDefault();let first=null;
+  Object.keys(rules).forEach(k=>{const i=document.getElementById(k),good=rules[k](i.value);i.parentElement.classList.toggle('bad',!good);if(!good&&!first)first=i});
+  if(first){first.focus();return}
+  const btn=form.querySelector('[type=submit]');btn.disabled=true;btn.innerHTML='<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+  try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})}catch(err){}
+  if(typeof fbq==='function')fbq('track','Lead');
+  document.getElementById('tour').classList.add('done');
+  document.getElementById('tour').scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+/* faq */
+document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{
+  const q=b.parentElement,open=!q.classList.contains('open');
+  document.querySelectorAll('.q').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')});
+  if(open){q.classList.add('open');b.setAttribute('aria-expanded','true')}
+}));
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
